@@ -87,7 +87,7 @@ En todo caso, os recomiendo siempre que trabajeis con temas HIJO (yo al menos su
 
 if (is_user_logged_in()){
 $cu = wp_get_current_user();
-echo 'ID: '.$cu->ID. '<br />';
+echo 'ID: '.$cu->ID.'<br />';
 echo 'Nombre de usuario: '.$cu->user_login.'<br />';
 }
 
