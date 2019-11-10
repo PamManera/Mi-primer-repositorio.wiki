@@ -1,15 +1,3 @@
-Skip to content
-
-Primary Menu
-
-Crear tema hijo (child) de WordPress en 5 minutos
-
-763 PALABRAS
-
-TIEMPO DE LECTURA: 4 MINUTOS
-
-POSTED ON 4 DICIEMBRE, 2018
-
 Una vez te has decidido a crear tu página usando una plantilla, lo primero que deberíamos hacer (para evitar futuras desgracias) sería crear un tema HIJO en WordPress.
 
 ¿Qué es un tema hijo?
